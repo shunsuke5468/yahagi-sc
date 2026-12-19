@@ -2590,25 +2590,36 @@ section.section[style*="var(--off)"] div[style*="border-radius:20px"]{border:non
    BELLMARE COACHING（2026-12）：湘南ベルマーレフットサル 出張コーチング特設
    ベルマーレカラー（緑・紺・ライム）。2027-01-05 以降はJSで自動的に非表示
    ========================================================= */
-.bmx{--g:#009346;--gd:#00803D;--n:#032A64;--nd:#021B45;--l:#C6F163;position:relative;overflow:hidden;color:#fff;
-  background:radial-gradient(120% 70% at 85% 0%,rgba(198,241,99,.20),transparent 55%),linear-gradient(160deg,var(--g) 0%,var(--gd) 34%,var(--n) 72%,var(--nd) 100%);
+.bmx{--g:#23A548;--gd:#178A3C;--n:#0B2A63;--nd:#061B45;--l:#A6E43C;position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(118deg,var(--n) 0 7%,transparent 7%),
+    linear-gradient(118deg,transparent 0 8.2%,var(--l) 8.2% 8.9%,transparent 8.9%),
+    linear-gradient(118deg,transparent 0 90%,var(--n) 90%),
+    linear-gradient(118deg,transparent 0 88.6%,var(--l) 88.6% 89.3%,transparent 89.3%),
+    linear-gradient(118deg,transparent 0 62%,rgba(11,42,99,.22) 62% 70%,transparent 70%),
+    linear-gradient(118deg,transparent 0 22%,rgba(255,255,255,.07) 22% 27%,transparent 27%),
+    radial-gradient(ellipse 80% 60% at 50% 38%,#3DBF54 0%,var(--g) 55%,var(--gd) 100%);
   padding:4.2rem 1.2rem 4.4rem;}
-.bmx::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
-  background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.045) 46px 48px);}
-.bmx::after{content:"BELLMARE";position:absolute;right:-.06em;bottom:-.2em;font-family:'Bebas Neue',sans-serif;font-size:clamp(7rem,24vw,19rem);line-height:1;color:rgba(255,255,255,.05);pointer-events:none;letter-spacing:.02em;}
+.bmx::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.6px) 0 0/9px 9px;
+  -webkit-mask:linear-gradient(118deg,transparent 30%,#000 55%,transparent 80%);mask:linear-gradient(118deg,transparent 30%,#000 55%,transparent 80%);opacity:.7;}
+.bmx::after{content:"BELLMARE";position:absolute;right:-.06em;bottom:-.2em;font-family:'Bebas Neue',sans-serif;font-size:clamp(7rem,24vw,19rem);line-height:1;color:rgba(255,255,255,.06);pointer-events:none;letter-spacing:.02em;}
 .bmx-in{position:relative;z-index:1;max-width:1120px;margin:0 auto;}
 .bmx-top{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;}
-.bmx-ey{font-family:'Bebas Neue',sans-serif;font-size:1.05rem;letter-spacing:.24em;color:var(--l);display:flex;align-items:center;gap:.7rem;}
+.bmx-ey{font-family:'Bebas Neue',sans-serif;font-size:1.05rem;letter-spacing:.24em;color:#fff;display:flex;align-items:center;gap:.7rem;}
 .bmx-ey::before{content:"";width:28px;height:2px;background:var(--l);}
+.bmx-lead{text-shadow:0 1px 2px rgba(6,27,69,.35);}
 .bmx-cd{font-family:'Bebas Neue',sans-serif;letter-spacing:.12em;font-size:.95rem;background:var(--l);color:var(--nd);padding:.18rem .7rem .1rem;}
 .bmx-cd b{font-size:1.25em;font-weight:400;margin:0 .15em;}
 .bmx-cd:empty{display:none;}
 .bmx-title{margin:1rem 0 0;font-weight:900;line-height:1.15;font-size:clamp(2rem,6.4vw,3.6rem);letter-spacing:.01em;}
 .bmx-title .c{color:#fff;}
 .bmx-title .x{font-family:'Bebas Neue',sans-serif;font-weight:400;color:var(--l);margin:0 .22em;font-size:.9em;}
-.bmx-title .b{color:var(--l);white-space:nowrap;}
+.bmx-title .b{color:#fff;white-space:nowrap;}
+.bmx-title .c{background:linear-gradient(180deg,#FFF3C4 0%,#E9C46A 55%,#B98B2E 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
 .bmx-title small{display:block;margin-top:.55rem;font-size:clamp(1rem,2.6vw,1.35rem);font-weight:800;letter-spacing:.12em;color:#fff;}
-.bmx-title small i{font-style:normal;font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.18em;color:var(--l);margin-right:.6em;}
+.bmx-title small{color:var(--l);}
+.bmx-title small i{font-style:normal;font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.18em;color:#fff;margin-right:.6em;}
 .bmx-lead{margin-top:1.1rem;font-size:.95rem;line-height:1.9;color:rgba(255,255,255,.9);max-width:40em;}
 .bmx-grid{display:grid;gap:2rem;margin-top:2.2rem;}
 .bmx-players{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;align-items:end;}
@@ -2618,7 +2629,7 @@ section.section[style*="var(--off)"] div[style*="border-radius:20px"]{border:non
 .bmx-p figcaption{background:var(--nd);padding:.5rem .3rem .55rem;line-height:1.45;text-align:center;font-size:.62rem;font-weight:800;letter-spacing:.06em;color:var(--l);}
 .bmx-p figcaption span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
 .bmx-days{display:grid;gap:1rem;}
-.bmx-day{background:rgba(2,27,69,.78);border:1px solid rgba(198,241,99,.35);border-top:3px solid var(--l);backdrop-filter:blur(2px);}
+.bmx-day{background:var(--n);border:2px solid var(--l);box-shadow:0 10px 28px rgba(6,27,69,.28);}
 .bmx-dh{display:flex;align-items:baseline;gap:.7rem;padding:.85rem 1.1rem .6rem;border-bottom:1px solid rgba(255,255,255,.12);}
 .bmx-dh b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:2.4rem;line-height:1;letter-spacing:.02em;color:#fff;}
 .bmx-dh span{font-family:'Bebas Neue',sans-serif;font-size:1.05rem;letter-spacing:.16em;color:var(--l);}
@@ -2630,13 +2641,15 @@ section.section[style*="var(--off)"] div[style*="border-radius:20px"]{border:non
 .bmx-by{grid-column:2;font-size:.78rem;font-weight:700;color:rgba(255,255,255,.78);line-height:1.6;}
 .bmx-by span{white-space:nowrap;margin-right:.5em;}
 .bmx-by b{color:var(--l);font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:1.05em;letter-spacing:.04em;margin-right:.15em;}
-.bmx-prog{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin-top:1rem;}
-.bmx-prog i{font-style:normal;font-family:'Bebas Neue',sans-serif;letter-spacing:.2em;color:var(--l);font-size:.95rem;margin-right:.3rem;}
-.bmx-prog span{border:1px solid rgba(255,255,255,.5);padding:.2rem .75rem;font-size:.8rem;font-weight:800;}
-.bmx-note{margin-top:.8rem;font-size:.75rem;color:rgba(255,255,255,.7);}
+.bmx-prog{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.2rem .1rem;margin-top:1rem;background:var(--l);color:var(--nd);padding:.75rem 1rem;}
+.bmx-prog i{font-style:normal;font-family:'Bebas Neue',sans-serif;letter-spacing:.2em;color:var(--n);font-size:.95rem;margin-right:.3rem;}
+.bmx-prog span{font-size:.95rem;font-weight:900;}
+.bmx-prog span+span::before{content:"・";}
+.bmx-prog i{flex-basis:100%;text-align:center;margin:0 0 .1rem;}
+.bmx-note{margin-top:.8rem;font-size:.75rem;color:rgba(255,255,255,.88);}
 .bmx-btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
-.bmx-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--l);color:var(--nd);font-weight:900;font-size:.9rem;padding:.85rem 1.4rem;text-decoration:none;transition:background .2s,transform .2s;}
-.bmx-btn:hover{background:#fff;transform:translateY(-2px);}
+.bmx-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--n);color:#fff;border:2px solid var(--l);font-weight:900;font-size:.9rem;padding:.85rem 1.4rem;text-decoration:none;transition:background .2s,transform .2s;}
+.bmx-btn:hover{background:var(--nd);transform:translateY(-2px);}
 .bmx-btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);}
 .bmx-btn.ghost:hover{background:rgba(255,255,255,.1);}
 @media(min-width:900px){
