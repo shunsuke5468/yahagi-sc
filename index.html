@@ -2585,6 +2585,73 @@ section.section[style*="var(--off)"] div[style*="border-radius:20px"]{border:non
 @media (prefers-reduced-motion: reduce){.dm-track{animation:none;flex-wrap:wrap;width:auto;padding:0 1.5rem;}.dm-track > :nth-child(n+6){display:none;}.dreams-sky.dm-on{-webkit-mask-image:none;mask-image:none;}}
 /* PDFボタン */
 .sp-flyer-dl{transform:none !important;font-style:normal !important;border-radius:0 !important;}
+
+/* =========================================================
+   BELLMARE COACHING（2026-12）：湘南ベルマーレフットサル 出張コーチング特設
+   ベルマーレカラー（緑・紺・ライム）。2027-01-05 以降はJSで自動的に非表示
+   ========================================================= */
+.bmx{--g:#009346;--gd:#00803D;--n:#032A64;--nd:#021B45;--l:#C6F163;position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(120% 70% at 85% 0%,rgba(198,241,99,.20),transparent 55%),linear-gradient(160deg,var(--g) 0%,var(--gd) 34%,var(--n) 72%,var(--nd) 100%);
+  padding:4.2rem 1.2rem 4.4rem;}
+.bmx::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.045) 46px 48px);}
+.bmx::after{content:"BELLMARE";position:absolute;right:-.06em;bottom:-.2em;font-family:'Bebas Neue',sans-serif;font-size:clamp(7rem,24vw,19rem);line-height:1;color:rgba(255,255,255,.05);pointer-events:none;letter-spacing:.02em;}
+.bmx-in{position:relative;z-index:1;max-width:1120px;margin:0 auto;}
+.bmx-top{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;}
+.bmx-ey{font-family:'Bebas Neue',sans-serif;font-size:1.05rem;letter-spacing:.24em;color:var(--l);display:flex;align-items:center;gap:.7rem;}
+.bmx-ey::before{content:"";width:28px;height:2px;background:var(--l);}
+.bmx-cd{font-family:'Bebas Neue',sans-serif;letter-spacing:.12em;font-size:.95rem;background:var(--l);color:var(--nd);padding:.18rem .7rem .1rem;}
+.bmx-cd b{font-size:1.25em;font-weight:400;margin:0 .15em;}
+.bmx-cd:empty{display:none;}
+.bmx-title{margin:1rem 0 0;font-weight:900;line-height:1.15;font-size:clamp(2rem,6.4vw,3.6rem);letter-spacing:.01em;}
+.bmx-title .c{color:#fff;}
+.bmx-title .x{font-family:'Bebas Neue',sans-serif;font-weight:400;color:var(--l);margin:0 .22em;font-size:.9em;}
+.bmx-title .b{color:var(--l);white-space:nowrap;}
+.bmx-title small{display:block;margin-top:.55rem;font-size:clamp(1rem,2.6vw,1.35rem);font-weight:800;letter-spacing:.12em;color:#fff;}
+.bmx-title small i{font-style:normal;font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.18em;color:var(--l);margin-right:.6em;}
+.bmx-lead{margin-top:1.1rem;font-size:.95rem;line-height:1.9;color:rgba(255,255,255,.9);max-width:40em;}
+.bmx-grid{display:grid;gap:2rem;margin-top:2.2rem;}
+.bmx-players{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;align-items:end;}
+.bmx-p{margin:0;position:relative;background:var(--nd);border-top:3px solid var(--l);}
+.bmx-p img{display:block;width:100%;height:auto;aspect-ratio:300/715;object-fit:cover;object-position:50% 0;}
+.bmx-p.mid{transform:translateY(-14px);}
+.bmx-p figcaption{background:var(--nd);padding:.5rem .3rem .55rem;line-height:1.45;text-align:center;font-size:.62rem;font-weight:800;letter-spacing:.06em;color:var(--l);}
+.bmx-p figcaption span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+.bmx-days{display:grid;gap:1rem;}
+.bmx-day{background:rgba(2,27,69,.78);border:1px solid rgba(198,241,99,.35);border-top:3px solid var(--l);backdrop-filter:blur(2px);}
+.bmx-dh{display:flex;align-items:baseline;gap:.7rem;padding:.85rem 1.1rem .6rem;border-bottom:1px solid rgba(255,255,255,.12);}
+.bmx-dh b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:2.4rem;line-height:1;letter-spacing:.02em;color:#fff;}
+.bmx-dh span{font-family:'Bebas Neue',sans-serif;font-size:1.05rem;letter-spacing:.16em;color:var(--l);}
+.bmx-dh em{margin-left:auto;font-style:normal;font-size:.72rem;font-weight:700;color:rgba(255,255,255,.6);}
+.bmx-row{display:grid;grid-template-columns:6.2rem 1fr;gap:.25rem .8rem;align-items:center;padding:.75rem 1.1rem;border-bottom:1px solid rgba(255,255,255,.08);}
+.bmx-row:last-child{border-bottom:0;}
+.bmx-cat{background:#fff;color:var(--nd);font-weight:900;font-size:.82rem;text-align:center;padding:.3rem .2rem;line-height:1.3;}
+.bmx-t{font-family:'Bebas Neue',sans-serif;font-size:1.65rem;line-height:1;letter-spacing:.03em;}
+.bmx-by{grid-column:2;font-size:.78rem;font-weight:700;color:rgba(255,255,255,.78);line-height:1.6;}
+.bmx-by span{white-space:nowrap;margin-right:.5em;}
+.bmx-by b{color:var(--l);font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:1.05em;letter-spacing:.04em;margin-right:.15em;}
+.bmx-prog{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin-top:1rem;}
+.bmx-prog i{font-style:normal;font-family:'Bebas Neue',sans-serif;letter-spacing:.2em;color:var(--l);font-size:.95rem;margin-right:.3rem;}
+.bmx-prog span{border:1px solid rgba(255,255,255,.5);padding:.2rem .75rem;font-size:.8rem;font-weight:800;}
+.bmx-note{margin-top:.8rem;font-size:.75rem;color:rgba(255,255,255,.7);}
+.bmx-btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.bmx-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--l);color:var(--nd);font-weight:900;font-size:.9rem;padding:.85rem 1.4rem;text-decoration:none;transition:background .2s,transform .2s;}
+.bmx-btn:hover{background:#fff;transform:translateY(-2px);}
+.bmx-btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);}
+.bmx-btn.ghost:hover{background:rgba(255,255,255,.1);}
+@media(min-width:900px){
+  .bmx{padding:6rem 2rem 6rem;}
+  .bmx-grid{grid-template-columns:1fr 1.08fr;gap:3rem;align-items:center;}
+  .bmx-players{gap:.8rem;}
+  .bmx-p figcaption{font-size:.72rem;}
+}
+@media(max-width:380px){ .bmx-row{grid-template-columns:5.4rem 1fr;} .bmx-t{font-size:1.45rem;} }
+/* お知らせ：リンク付き・ピン留め */
+.nw-pin{display:inline-block;font-family:'Bebas Neue',sans-serif;letter-spacing:.14em;font-size:.8rem;background:#C6F163;color:#021B45;padding:1px 8px 0;margin-right:.5rem;vertical-align:2px;}
+.nw-link{display:inline-block;margin-top:.45rem;font-size:.85rem;font-weight:800;color:var(--red);text-decoration:none;border-bottom:1px solid currentColor;}
+.nw-link:hover{opacity:.75;}
+.nw-title-a{color:inherit;text-decoration:none;}
+.nw-title-a:hover{color:var(--red);}
 </style>
 <noscript><style>#contact .final-bg{background-image:image-set(url('images/hero_bg.webp') type('image/webp'), url('images/hero_bg.JPG') type('image/jpeg')) !important;}
 </style></noscript>
@@ -2767,6 +2834,48 @@ section.section[style*="var(--off)"] div[style*="border-radius:20px"]{border:non
 </div>
 
 <div class="div-stripe"></div>
+
+<!-- ===== BELLMARE COACHING（2026-12 特設）：湘南ベルマーレフットサル 出張コーチング ===== -->
+<section class="bmx" id="bellmare-coaching" data-until="2027-01-05T00:00:00+09:00" aria-label="矢作SC×湘南ベルマーレフットサル 出張コーチング">
+  <div class="bmx-in">
+    <div class="bmx-top">
+      <div class="bmx-ey">SPECIAL EVENT</div>
+      <div class="bmx-cd" id="bmxCd"></div>
+    </div>
+    <h2 class="bmx-title"><span class="c">矢作SC</span><span class="x">&times;</span><span class="b">ベルマーレ</span>
+      <small><i>COACHING</i>出張コーチング</small></h2>
+    <p class="bmx-lead">湘南ベルマーレフットサルクラブの3選手が、矢作SCにやってきます。プロのトレーニングのあとは、雑談・記念撮影・サイン会も。</p>
+
+    <div class="bmx-grid">
+      <div class="bmx-players">
+        <figure class="bmx-p"><img src="images/bm-coach-ito.jpg" alt="#1 伊藤貫大選手" width="304" height="715" loading="lazy" decoding="async"><figcaption><span>#1 伊藤貫大</span>GK<br>1年・キッズ</figcaption></figure>
+        <figure class="bmx-p mid"><img src="images/bm-coach-kawasaki.jpg" alt="#62 川崎竜聖選手" width="320" height="715" loading="lazy" decoding="async"><figcaption><span>#62 川崎竜聖</span>2〜6年<br>1年・キッズ</figcaption></figure>
+        <figure class="bmx-p"><img src="images/bm-coach-sano.jpg" alt="#14 佐野昇選手" width="320" height="715" loading="lazy" decoding="async"><figcaption><span>#14 佐野昇</span>U-12<br>1年・キッズ</figcaption></figure>
+      </div>
+
+      <div>
+        <div class="bmx-days">
+          <div class="bmx-day">
+            <div class="bmx-dh"><b>12.27</b><span>SUN</span><em>12月27日（日）</em></div>
+            <div class="bmx-row"><div class="bmx-cat">U-12</div><div class="bmx-t">8:30 – 10:00</div><div class="bmx-by">担当 <b>#14</b>佐野昇</div></div>
+            <div class="bmx-row"><div class="bmx-cat">3・2年</div><div class="bmx-t">8:30 – 10:00</div><div class="bmx-by">担当 <b>#62</b>川崎竜聖</div></div>
+            <div class="bmx-row"><div class="bmx-cat">GK</div><div class="bmx-t">8:30 – 10:00</div><div class="bmx-by">担当 <b>#1</b>伊藤貫大</div></div>
+            <div class="bmx-row"><div class="bmx-cat">1年・キッズ</div><div class="bmx-t">10:30 – 11:30</div><div class="bmx-by">担当 <span><b>#62</b>川崎竜聖</span><span><b>#1</b>伊藤貫大</span><span><b>#14</b>佐野昇</span></div></div>
+          </div>
+          <div class="bmx-day">
+            <div class="bmx-dh"><b>1.4</b><span>MON</span><em>1月4日（月）</em></div>
+            <div class="bmx-row"><div class="bmx-cat">6・5・4年</div><div class="bmx-t">8:30 – 10:30</div><div class="bmx-by">担当 <b>#62</b>川崎竜聖</div></div>
+          </div>
+        </div>
+        <div class="bmx-prog"><i>PROGRAM</i><span>トレーニング</span><span>雑談</span><span>記念撮影</span><span>サイン会</span></div>
+        <p class="bmx-note">※カテゴリーは変更となる場合があります。</p>
+        <div class="bmx-btns">
+          <a class="bmx-btn" href="images/bellmare-coaching-2026.jpg" target="_blank" rel="noopener">告知画像を見る →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- QUICK GUIDE：入会に必要な情報の要約（2026-10 情報設計の見直し） -->
 <section class="section qk" id="quick">
@@ -4882,6 +4991,24 @@ document.querySelectorAll('#mobileMenu a').forEach(link => {
   targets.forEach(function(el){ io.observe(el); });
 })();
 
+// ======= BELLMARE COACHING：カウントダウンと期限後の自動非表示 =======
+(function(){
+  var sec = document.getElementById('bellmare-coaching');
+  if(!sec) return;
+  var now = new Date();
+  if(now >= new Date(sec.getAttribute('data-until'))){ sec.style.display='none'; return; }
+  var cd = document.getElementById('bmxCd');
+  var days = [ {d:'2026-12-27T00:00:00+09:00', end:'2026-12-27T12:00:00+09:00'}, {d:'2027-01-04T00:00:00+09:00', end:'2027-01-04T11:00:00+09:00'} ];
+  for(var i=0;i<days.length;i++){
+    var st = new Date(days[i].d), en = new Date(days[i].end);
+    if(now < st){
+      var n = Math.ceil((st - now)/86400000);
+      cd.innerHTML = (i===0 ? 'あと' : '次回まで あと') + '<b>' + n + '</b>日';
+      break;
+    } else if(now < en){ cd.textContent = 'TODAY 本日開催'; break; }
+  }
+})();
+
 // ======= NEWS LOADER (news.json) =======
 (function(){
   var box = document.getElementById('news-list');
@@ -4902,12 +5029,15 @@ document.querySelectorAll('#mobileMenu a').forEach(link => {
     }
     box.innerHTML = items.map(function(it){
       var color = catColor[it.category] || '#666';
+      var link = it.link ? String(it.link) : '';
+      var ttl = (it.pin ? '<span class="nw-pin">PICK UP</span>' : '') + (link ? '<a class="nw-title-a" href="' + link + '">' + (it.title||'') + '</a>' : (it.title||''));
       return '<div style="display:flex;gap:1rem;align-items:flex-start;padding:1.1rem .25rem;border-bottom:1px solid var(--border);flex-wrap:wrap;">' +
         '<div style="font-family:\'Inter\',sans-serif;font-size:.82rem;font-weight:700;color:var(--text3);min-width:84px;padding-top:2px;">' + fmtDate(it.date) + '</div>' +
         '<div style="font-size:.72rem;font-weight:800;color:#fff;background:' + color + ';padding:3px 12px;border-radius:100px;white-space:nowrap;letter-spacing:.05em;">' + (it.category||'') + '</div>' +
         '<div style="flex:1;min-width:200px;">' +
-          '<div style="font-size:.95rem;font-weight:700;color:var(--text);line-height:1.5;">' + (it.title||'') + '</div>' +
+          '<div style="font-size:.95rem;font-weight:700;color:var(--text);line-height:1.5;">' + ttl + '</div>' +
           (it.body ? '<div style="font-size:.85rem;color:var(--text2);line-height:1.7;margin-top:.35rem;">' + it.body + '</div>' : '') +
+          (link ? '<a class="nw-link" href="' + link + '">' + (it.linkText || '詳しく見る →') + '</a>' : '') +
         '</div>' +
       '</div>';
     }).join('');
@@ -4918,10 +5048,20 @@ document.querySelectorAll('#mobileMenu a').forEach(link => {
   // 空のままなら news.json を読み込みます。
   var NEWS_API_URL = "https://script.google.com/macros/s/AKfycbwE0n8H41AdIlDMN5_BEIJ1SWgn4dkvjcJWOMrAujhInnMh5qR5kSIpeqLDWXMyVEhK/exec"; // 例: "https://script.google.com/macros/s/XXXX/exec"
 
+  // ===== 先頭に固定するお知らせ（until を過ぎると自動で消えます） =====
+  var PINNED = [
+    { date:'2026-12-20', category:'イベント', pin:true, until:'2027-01-05T00:00:00+09:00',
+      title:'12/27(日)・1/4(月) 湘南ベルマーレフットサル 出張コーチング',
+      body:'伊藤貫大選手・川崎竜聖選手・佐野昇選手がやってきます。カテゴリーごとの時間割はこちら。',
+      link:'#bellmare-coaching', linkText:'時間割を見る →' }
+  ];
+
   function show(data){
     if(!Array.isArray(data)) data = [];
     data.sort(function(a,b){ return new Date(b.date) - new Date(a.date); });
-    render(data.slice(0,5));
+    var now = new Date();
+    var pins = PINNED.filter(function(p){ return !p.until || now < new Date(p.until); });
+    render(pins.concat(data).slice(0,5));
   }
 
   function loadFromJson(){
