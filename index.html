@@ -2242,7 +2242,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 @media (prefers-reduced-motion: reduce){ .ev-photo,.ev-photo img,.ev-btn{transition:none;} }
 
 /* ===== OBの活躍：ベルマーレ フットサルのロゴを背景に（左下） ===== */
-.ob-stage::before{content:'';position:absolute;z-index:0;left:39%;bottom:1.8rem;width:116px;height:180px;background:url('images/bellmare_futsal_logo.png') center/contain no-repeat;opacity:.55;pointer-events:none;}
+.ob-stage::before{content:'';position:absolute;z-index:0;left:39%;bottom:1.8rem;width:116px;height:180px;background:url('images/bellmare-futsal-logo.png') center/contain no-repeat;opacity:.55;pointer-events:none;}
 @media (max-width:860px){ .ob-stage::before{left:1rem;bottom:4.2rem;width:82px;height:127px;opacity:.6;} }
 /* ===== 自前の書体（英数字のみ・2026-10） ===== */
 @font-face{font-family:'Bebas Neue';src:url('bebas-neue.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0,U+00B7,U+00D7,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026;}
@@ -2610,6 +2610,7 @@ section.section[style*="var(--off)"] div[style*="border-radius:20px"]{border:non
   -webkit-mask:linear-gradient(200deg,#000,transparent 70%);mask:linear-gradient(200deg,#000,transparent 70%);}
 .bmx-in{position:relative;z-index:1;max-width:1120px;margin:0 auto;}
 .bmx-top{display:flex;justify-content:center;align-items:center;gap:.6rem;}
+.bmx-logo{width:auto;height:58px;background:#fff;padding:5px 6px;margin-right:.2rem;}
 .bmx-ey{font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:.26em;color:#fff;}
 .bmx-cd{font-family:'Bebas Neue',sans-serif;letter-spacing:.12em;font-size:.95rem;background:var(--l);color:var(--nd);padding:.15rem .7rem .05rem;}
 .bmx-cd b{font-size:1.25em;font-weight:400;margin:0 .15em;}
@@ -2845,7 +2846,7 @@ section.section[style*="var(--off)"] div[style*="border-radius:20px"]{border:non
 <!-- ===== BELLMARE COACHING（2026-12 特設）：湘南ベルマーレフットサル 出張コーチング ===== -->
 <section class="bmx" id="bellmare-coaching" data-until="2027-01-05T00:00:00+09:00" aria-label="矢作SC×湘南ベルマーレフットサル 出張コーチング">
   <div class="bmx-in">
-    <div class="bmx-top"><div class="bmx-ey">SPECIAL EVENT</div><div class="bmx-cd" id="bmxCd"></div></div>
+    <div class="bmx-top"><img class="bmx-logo" src="images/bellmare-futsal-logo.png" alt="湘南ベルマーレフットサルクラブ" width="206" height="320" loading="lazy" decoding="async"><div class="bmx-ey">SPECIAL EVENT</div><div class="bmx-cd" id="bmxCd"></div></div>
     <h2 class="bmx-title"><span class="c">矢作SC</span><span class="x">&times;</span><span class="b">ベルマーレ</span><span class="s">出張コーチング</span></h2>
     <p class="bmx-note">※カテゴリーは変更となる場合があります</p>
 
